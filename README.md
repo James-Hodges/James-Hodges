@@ -1,4 +1,12 @@
-## Hi there 👋
+## Welcome to my page
+
+My most recent project has been an integration that helps you connect Stata to your VScode IDE, and write Quarto documents to render them directly into professional PDFs and slides, using Latex typesetting.
+
+This summer I am working on aggregating the IPEDs data and creating a panel dataset out of it. 
+
+Contact me at jhodges@reed.edu
+
+
 
 <!--
 **James-Hodges/James-Hodges** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
